@@ -1,0 +1,20 @@
+"features" : {
+    "RID": 2,
+    "SUBJID": "ADNI_011",
+    "PHASE": "ADNI1",
+    "VISCODE": "bl",
+    "VISCODE2": "bl",
+    "EXAMDATE": "2005-09-08",
+    "PHC_Visit": 1,
+    "PHC_Age_Cognition": 74,
+    "PHC_Diagnosis": 1,
+    "PHC_Sex": 1,
+    "PHC_Race": 5,
+    "PHC_Ethnicity": 2,
+    "PHC_Education": 16,
+    "PHC_MEM": 0.27893,
+    "PHC_EXF": 0.345678,
+    "PHC_LAN": 0.256789,
+    "PHC_VSP": 0.897534,
+    "update_stamp": "2025-05-19 11:07:00 AM"
+}
